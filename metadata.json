@@ -1,0 +1,6 @@
+{
+  "name": "الحسابات",
+  "description": "تطبيق محلي لإدارة الحسابات الشخصية ومتابعة المبالغ المستحقة لك وعليك بعدة عملات دون الحاجة إلى إنترنت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
